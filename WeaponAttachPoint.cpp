@@ -1,0 +1,49 @@
+// Natives that use this enum:
+//   WEAPON::GIVE_WEAPON_TO_PED                           0x5E3BDDBCB83F3D84
+//   WEAPON::GIVE_WEAPON_TO_PED_WITH_OPTIONS              0xBE7E42B07FD317AC
+//   WEAPON::_SET_FORCE_CURRENT_WEAPON_INTO_COCKED_STATE  0x5230D3F6EE56CFE6
+//   WEAPON::SET_CURRENT_PED_WEAPON                       0xADF692B254977C0C
+//   WEAPON::GET_CURRENT_PED_WEAPON                       0x3A87E44BB9A01D54
+//   WEAPON::GET_CURRENT_PED_WEAPON_ENTITY_INDEX          0x3B390A939AF0B5FC
+//   WEAPON::GET_PED_WEAPON_GUID_AT_ATTACH_POINT          0x6929E22158E52265
+//   WEAPON::_SET_PED_WEAPON_ATTACH_POINT_VISIBILITY      0x67E21ACC5C0C970C
+//   WEAPON::MAKE_PED_DROP_WEAPON                         0xCEF4C65DE502D367
+//   WEAPON::_GET_WEAPON_ATTACH_POINT                     0xCAD4FE9398820D24
+//   PLAYER::_0xCFFC3ECCD7A5CCEB                          0xCFFC3ECCD7A5CCEB
+
+enum class WeaponAttachPoint
+{
+	Invalid = -1,
+	HandPrimary = 0,
+	HandSecondary = 1,
+	PistolR = 2,
+	MaxHandWeaponAttachPoints = 2,
+	PistolL = 3,
+	Knife = 4,
+	Lasso = 5,
+	Thrower = 6,
+	Bow = 7,
+	BowAlternate = 8,
+	Rifle = 9,
+	RifleAlternate = 10,
+	Lantern = 11,
+	TempLantern = 12,
+	Melee = 13,
+	MaxSyncedWeaponAttachPoints = 13,
+	Hip = 14,
+	Boot = 15,
+	Back = 16,
+	Front = 17,
+	Shouldersling = 18,
+	Leftbreast = 19,
+	Rightbreast = 20,
+	Leftarmpit = 21,
+	Rightarmpit = 22,
+	LeftarmpitRifle = 23,
+	Satchel = 24,
+	LeftarmpitBow = 25,
+	RightHandExtra = 26,
+	LeftHandExtra = 27,
+	RightHandAux = 28,
+	MaxWeaponAttachPoints = 29,
+};

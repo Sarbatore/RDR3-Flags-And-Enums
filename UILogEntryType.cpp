@@ -1,0 +1,41 @@
+// Natives that use this enum:
+//   UILOG::_UILOG_IS_ENTRY_REGISTERED            0xB8188CCF52202475
+//   UILOG::_UILOG_ADD_ENTRY_HASH                 0x69D5479982355D8F
+//   UILOG::_UILOG_ADD_ITEM_TO_TASK_LIST          0x49C63FDF69744A27
+//   UILOG::_UILOG_SET_ENTRY_ICON_TEXTURE         0x6965469934958D8F
+//   UILOG::_UILOG_SET_ENTRY_BRIEF_TEXTURE        0x69684D9936958D8F
+//   UILOG::_UILOG_UPDATE_ENTRY_SUBHEADER         0x80D6524190258C3E
+//   UILOG::_UILOG_SET_ENTRY_PINNED               0x72A5CD214B342568
+//   UILOG::_UILOG_MARK_ENTRY_AVAILABILITY        0x13E8D7DD08543482
+//   UILOG::_UILOG_MARK_ALL_ENTRIES_AVAILABILITY  0x3920574CF0A2B7B6
+//   UILOG::_UILOG_REMOVE_ENTRY                   0xD594A19BE09A75C6
+//   UILOG::_UILOG_SET_DISPLAY_COMPLETION_RATING  0xA31013798FADCADC
+//   UILOG::_0xA49D6D503E3EA847                   0xA49D6D503E3EA847
+//   UILOG::_0x763637F9B838B0A7                   0x763637F9B838B0A7
+//   UILOG::_UILOG_ADD_OR_UPDATE_OBJECTIVE        0xB43163388484CC87
+//   UILOG::_0xA20398536B7F1134                   0xA20398536B7F1134
+//   UILOG::_UILOG_SET_PENDING_DETAILS_ID         0x136A027CF37B0A4F
+
+enum class UILogEntryType
+{
+	Mission = 0,
+	StoryMission = 1,
+	StoryMissionCompleted = 2,
+	_0x07350314 = 3,
+	ProcMission = 4,
+	Challenge = 5,
+	MissionChallenge = 6,
+	Recipe = 7,
+	ItemRequest = 8,
+	_0x1ADB81F2 = 9,
+	MPStoryMission = 10,
+	DailyChallenge = 11,
+	DailyRoleBountyHunter = 12,
+	DailyRoleTrader = 13,
+	DailyRoleCollector = 14,
+	DailyRoleMoonshiner = 15,
+	DailyRoleNaturalist = 16,
+	_0x1D351B7E = 17,
+	DailyStreak = 18,
+	Invalid = 19,
+};

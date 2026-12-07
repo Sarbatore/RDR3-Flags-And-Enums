@@ -1,0 +1,37 @@
+// Natives that use this enum:
+//   INVENTORY::_INVENTORY_IS_INVENTORY_ITEM_FLAG_ENABLED  0x245D07651B1D183B
+
+enum class ItemFlags
+{
+	IntrinsicItem = (1 << 0),
+	PreventRemoval = (1 << 1),
+	Legendary = (1 << 2),
+	CanBeEquipped = (1 << 3),
+	CanBeInspected = (1 << 4),
+	_0x60A2C59C = (1 << 5),
+	UseItemModel = (1 << 6),
+	InspectOnly = (1 << 7),
+	InspectAlways = (1 << 8),
+	_0x3EF935A9 = (1 << 9),
+	_0x2D2516CE = (1 << 10),
+	_0x8017BCB2 = (1 << 11),
+	_0x5156DF31 = (1 << 12),
+	_0x91C6600F = (1 << 13),
+	_0x641A84B8 = (1 << 14),
+	_0xB6512924 = (1 << 15),
+	_0x88464D0F = (1 << 16),
+	_0x407ABD69 = (1 << 17),
+	_0x9E3E0F9E = (1 << 18),
+	_0xBE8E503E = (1 << 19),
+	_0xD5BDA008 = (1 << 20),
+	_0x7C25C5D5 = (1 << 21),
+	SpecAmmo = (1 << 22),
+	CanBeMailed = (1 << 23),
+	IsMeat = (1 << 24),
+	_0xB9590A10 = (1 << 25),
+	CannotBeMoved = (1 << 26),
+	QualityRuined = (1 << 27),
+	QualityPoor = (1 << 28),
+	QualityNormal = (1 << 29),
+	QualityPristine = (1 << 30),
+};

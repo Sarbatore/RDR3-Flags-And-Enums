@@ -1,0 +1,51 @@
+// Natives that use this enum:
+//   FIRE::ADD_EXPLOSION                          0x7D6F58F69DA92530
+//   FIRE::ADD_OWNED_EXPLOSION                    0xD84A917A64D4D016
+//   FIRE::_0xB7DF150605EEDC9B                    0xB7DF150605EEDC9B
+//   FIRE::ADD_EXPLOSION_WITH_USER_VFX            0x53BA259F3A67A99E
+//   FIRE::IS_EXPLOSION_IN_AREA                   0x8391BA4313A25AD3
+//   FIRE::IS_EXPLOSION_ACTIVE_IN_AREA            0xD96E82AEBFFAAFF0
+//   FIRE::IS_EXPLOSION_IN_SPHERE                 0xD62DD846D82CBB90
+//   FIRE::IS_EXPLOSION_IN_ANGLED_AREA            0x5AE661ECD18524C9
+//   FIRE::GET_OWNER_OF_EXPLOSION_IN_ANGLED_AREA  0x8002DDAB58594D78
+
+enum class ExplosionTag
+{
+	Dontcare = -1,
+	Grenade = 0,
+	Stickybomb = 1,
+	Molotov = 2,
+	MolotovVolatile = 3,
+	HIOctane = 4,
+	Car = 5,
+	Plane = 6,
+	PetrolPump = 7,
+	DirSteam = 8,
+	DirFlame = 9,
+	DirWaterHydrant = 10,
+	Boat = 11,
+	Bullet = 12,
+	Smokegrenade = 13,
+	Bzgas = 14,
+	GasCanister = 15,
+	Extinguisher = 16,
+	Train = 17,
+	DirFlameExplode = 18,
+	VehicleBullet = 19,
+	BirdCrap = 20,
+	Firework = 21,
+	Torpedo = 22,
+	TorpedoUnderwater = 23,
+	Lantern = 24,
+	Dynamite = 25,
+	Dynamitestack = 26,
+	DynamiteVolatile = 27,
+	RiverBlast = 28,
+	PlacedDynamite = 29,
+	FireArrow = 30,
+	DynamiteArrow = 31,
+	PhosphorousBullet = 32,
+	LightningStrike = 33,
+	TrackingArrow = 34,
+	PoisonBottle = 35,
+};
